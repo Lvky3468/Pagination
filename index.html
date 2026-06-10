@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title></title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 align="center">Client-Side Pagination</h1>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Course</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <div class="pagination">
+      <button onclick="prev()">previous</button>
+      <span id="pageNo"></span>
+      <button onclick="next()">next</button>
+    </div>
+    <section class="about-project">
+      <h2>About This Project</h2>
+      <p>
+        This project demonstrates client-side pagination using HTML, CSS, and
+        JavaScript. Student records are stored in an array of objects and
+        displayed dynamically in a table. JavaScript is used to divide the data
+        into pages and navigate through records using Next and Previous buttons.
+      </p>
+    </section>
+    <script src="script.js" async defer></script>
+  </body>
+</html>
